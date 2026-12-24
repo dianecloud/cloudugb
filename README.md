@@ -1,9 +1,10 @@
-
 cheatsheets/index.md
 Markdown
 ·
 master
 # Cheatsheets
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fdianecloud%2Fcloudugb.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fdianecloud%2Fcloudugb?ref=badge_shield)
+
 
 
 cheatsheets/shell/links.md
@@ -185,3 +186,7 @@ Markdown
 master
 - [Printing][] cheatsheets
 [Printing]: {% link cheatsheets/go/code/printing/index.md %}
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fdianecloud%2Fcloudugb.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fdianecloud%2Fcloudugb?ref=badge_large)
